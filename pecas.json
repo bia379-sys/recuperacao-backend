@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nome": "Parafuso M8",
+    "quantidade": 50
+  },
+  {
+    "id": 2,
+    "nome": "Porca Sextavada",
+    "quantidade": 120
+  },
+  {
+    "id": 3,
+    "nome": "Arruela Lisa",
+    "quantidade": 75
+  }
+]

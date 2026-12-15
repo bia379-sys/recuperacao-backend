@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nome": "Motor Elétrico 5HP",
+    "quantidade": 10
+  },
+  {
+    "id": 2,
+    "nome": "Válvula Solenóide",
+    "quantidade": 25
+  },
+  {
+    "id": 3,
+    "nome": "Sensor de Presença",
+    "quantidade": 40
+  },
+  {
+    "id": 4,
+    "nome": "Relé Térmico",
+    "quantidade": 15
+  }
+]
