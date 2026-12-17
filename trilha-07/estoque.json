@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Parafuso",
+    "categoria": "Material",
+    "quantidade": 18,
+    "valorUnitario": 40
+  },
+  {
+    "id": 2,
+    "nome": "Chave Inglesa",
+    "categoria": "Ferramentas",
+    "quantidade": 6,
+    "valorUnitario": 7
+  }
+]
