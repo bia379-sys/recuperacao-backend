@@ -43,7 +43,7 @@ function buscarIndice(dados, id) {
 }
 
 function cadastrarMaterial(dados) {
-  console.log('\n--- CADASTRAR NOVO MATERIAL ---');
+  console.log('--- CADASTRAR NOVO MATERIAL ---');
 
   const nome = readline.question('Nome do material: ').trim();
   if (!nome) {
@@ -80,7 +80,7 @@ function cadastrarMaterial(dados) {
 }
 
 function listarMateriais(dados) {
-  console.log('\n--- LISTAGEM COMPLETA DO ESTOQUE ---');
+  console.log('--- LISTAGEM COMPLETA DO ESTOQUE ---');
 
   if (dados.length === 0) {
     console.log('Nenhum material cadastrado no estoque.');
@@ -103,7 +103,7 @@ function listarMateriais(dados) {
 }
 
 function consultarPorId(dados) {
-  console.log('\n--- CONSULTAR MATERIAL POR ID ---');
+  console.log('--- CONSULTAR MATERIAL POR ID ---');
 
   const id = Number(readline.question('Digite o ID do material: '));
   if (!Number.isInteger(id)) {
@@ -120,7 +120,7 @@ function consultarPorId(dados) {
   const item = dados[indice];
   const totalItem = item.quantidade * item.valorUnitario;
 
-  console.log(`\n[LOCALIZADO] ID: ${item.id}`);
+  console.log(`[LOCALIZADO] ID: ${item.id}`);
   console.log(`Nome: ${item.nome}`);
   console.log(`Categoria: ${item.categoria}`);
   console.log(`Quantidade: ${item.quantidade}`);
@@ -129,7 +129,7 @@ function consultarPorId(dados) {
 }
 
 function atualizarMaterial(dados) {
-  console.log('\n--- ATUALIZAR MATERIAL ---');
+  console.log('--- ATUALIZAR MATERIAL ---');
 
   const id = Number(
     readline.question('Digite o ID do material a atualizar: '),
@@ -179,7 +179,7 @@ function atualizarMaterial(dados) {
 }
 
 function excluirMaterial(dados) {
-  console.log('\n--- EXCLUIR MATERIAL ---');
+  console.log('--- EXCLUIR MATERIAL ---');
 
   const id = Number(readline.question('Digite o ID do material a excluir: '));
   const indice = buscarIndice(dados, id);
@@ -240,10 +240,10 @@ function menu() {
         excluirMaterial(dados);
         break;
       case '0':
-        console.log('\nSaindo do sistema... Ate logo!');
+        console.log('Saindo do sistema... Ate logo!');
         break;
       default:
-        console.log('\n[OPCAO INVALIDA] Escolha uma opcao valida entre 0 e 5.');
+        console.log('[OPCAO INVALIDA] Escolha uma opcao valida entre 0 e 5.');
     }
   }
 }
